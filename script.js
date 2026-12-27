@@ -56,6 +56,7 @@ revealElements.forEach(element => {
     element.classList.add("reveal");
 });
 
+
 const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -64,7 +65,8 @@ const revealObserver = new IntersectionObserver((entries, observer) => {
         }
     });
 }, {
-    threshold: 0.12
+    threshold: 0.08,
+    rootMargin: "0px 0px -40px 0px"
 });
 
 revealElements.forEach(element => {
